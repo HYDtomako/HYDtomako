@@ -19,18 +19,23 @@
 
 <!-- ============ 3. GitHub Stats + Top Languages ============ -->
 <!--
-  注意：官方公共实例 github-readme-stats.vercel.app 已被 Vercel 暂停（返回 DEPLOYMENT_PAUSED），
-  所以这里用的是社区镜像 github-readme-stats-git-master-rickstaa.vercel.app（当前可用）。
-  如果镜像哪天也失效，最稳的办法是自己部署一份：
-    1. 打开 https://github.com/anuraghazra/github-readme-stats ，点 "Deploy to Vercel" 导入到自己账号
-    2. 环境变量加 PAT_1 = 你的 GitHub Personal Access Token（勾 repo、read:user）
-    3. 部署完拿到 https://xxx.vercel.app ，把下面两行的域名换成你自己的即可
+  统计卡片用的是 github-profile-summary-cards 与 streak-stats 两个公共实例。
+  早前用过的 github-readme-stats（官方实例已 DEPLOYMENT_PAUSED，社区镜像频繁被 GitHub API 限流，
+  会直接渲染成 "Something went wrong"），所以换成下面这组。
+  如果哪天它们也失效，最稳的办法是自己部署一份：
+    1. 打开 https://github.com/vn7n24fzkq/github-profile-summary-cards ，按 README 部署到自己账号
+    2. 环境变量加 GITHUB_TOKEN = 你的 GitHub Personal Access Token（勾 repo、read:user）
+    3. 部署完拿到自己的域名，把下面几行的域名换掉即可
 -->
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=HYDtomako&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=HYDtomako&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HYDtomako&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HYDtomako&theme=tokyonight" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HYDtomako&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
 
 ---
