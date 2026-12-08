@@ -19,19 +19,16 @@
 
 <!-- ============ 3. GitHub Stats + Top Languages ============ -->
 <!--
-  统计卡片用 github-readme-stats 的社区部署实例（带 A+/A/B… 等级环）。
-  官方实例 github-readme-stats.vercel.app 已被 Vercel 暂停（DEPLOYMENT_PAUSED），
-  其它镜像也常被 GitHub API 限流、直接渲染成 "Something went wrong"，当前这个实例可用。
-  若哪天它也失效，最稳的是自己部署一份：
-    1. 打开 https://github.com/anuraghazra/github-readme-stats ，点 "Deploy to Vercel" 导入到自己账号
-    2. 环境变量加 PAT_1 = 你的 GitHub Personal Access Token（勾 repo、read:user）
-    3. 部署完拿到 https://xxx.vercel.app ，把下面两行的域名换成自己的即可
+  统计卡片由仓库自己的 GitHub Actions 生成（.github/workflows/readme-cards.yml），
+  图片存于 profile/ 目录，README 直接引用本地文件。不依赖任何第三方图片服务，
+  不会因为公共实例被限流或暂停而显示错误图。
+  以后想改颜色或字段，改 workflow 里的 options，然后跑一次 workflow。
 -->
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=HYDtomako&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=HYDtomako&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
