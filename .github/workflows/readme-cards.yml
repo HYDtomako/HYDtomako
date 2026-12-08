@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 22 * * *" # 每天北京时间 06:00
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/readme-cards.yml"
 
 jobs:
   build:
